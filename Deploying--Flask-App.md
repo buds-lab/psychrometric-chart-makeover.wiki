@@ -7,7 +7,10 @@ https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create-deploy-python-flas
 However, I had to use this guide regarding the credentials 
 https://medium.com/@rodkey/deploying-a-flask-application-on-aws-a72daba6bb80
 
-Problems
+## Problems Encountered
+
+1) application, not app
+
 In the flask tutorial, you use 
 ```python
 #Define flask name
@@ -28,5 +31,8 @@ application = Flask(__name__)
 def graphs():
     #Code goes here
 ```
+
+2) Latex
+The code uses latex but latex is not installed on server
 
 But of course it still doesn't work
