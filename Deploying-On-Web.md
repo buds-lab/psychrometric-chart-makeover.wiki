@@ -18,7 +18,7 @@ app = Flask(__name__)
 def graphs():
     #Code goes here
 ```
-Howver `app` must be changed to `application` for the WSGI deployment, and the file must be called `application.py`
+Howver `app` must be changed to `application` for the WSGI deployment, and the file must be called `application.py` http://blog.uptill3.com/2012/08/25/python-on-elastic-beanstalk.html
 ```python
 #Define flask name
 application = Flask(__name__)
