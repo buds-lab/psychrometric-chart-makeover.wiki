@@ -6,3 +6,27 @@ https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create-deploy-python-flas
 
 However, I had to use this guide regarding the credentials 
 https://medium.com/@rodkey/deploying-a-flask-application-on-aws-a72daba6bb80
+
+Problems
+In the flask tutorial, you use 
+```python
+#Define flask name
+app = Flask(__name__)
+
+#Load Base version of the graph with default values
+@app.route('/')
+def graphs():
+    #Code goes here
+```
+Howver `app` must be changed to `application` for the WSGI deployment, and the file must be called `application.py`
+```python
+#Define flask name
+application = Flask(__name__)
+
+#Load Base version of the graph with default values
+@application.route('/')
+def graphs():
+    #Code goes here
+```
+
+But of course it still doesn't work
