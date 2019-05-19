@@ -35,4 +35,16 @@ def graphs():
 2) Latex
 The code uses latex but latex is not installed on server
 
-But of course it still doesn't work
+3) `.ebextensions`
+
+Added an `.ebextensions` directory with a file `pj-psychro.config` according to the following response https://stackoverflow.com/questions/41812497/aws-elastic-beanstalk-script-timed-out-before-returning-headers-application-p
+
+```
+files:
+  "/etc/httpd/conf.d/wsgi_custom.conf":
+    mode: "000644"
+    owner: root
+    group: root
+    content: |
+      WSGIApplicationGroup %{GLOBAL}
+```
