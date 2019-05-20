@@ -23,4 +23,4 @@ The app shoudld be locally hosted at http://127.0.0.1:5000/
 
 2) Run `eb deploy`
 
-if it doesn't work, talk to PJ or see the elastic beanstalk documentation - it sucks
+if it doesn't work, check out the wiki, talk to PJ or see the elastic beanstalk-flask documentaiton which is a buit sucky https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create-deploy-python-flask.html
